@@ -28,6 +28,6 @@ I'm a third-year Data Science student at Ho Chi Minh City University of Industry
 
 ## 📫 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiện-văn-726890417/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maivanthien)
 
 📍 Ho Chi Minh City, Vietnam
